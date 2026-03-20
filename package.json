@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-downloader-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp para descarregar vídeos do YouTube, TikTok, Twitter e Facebook",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
